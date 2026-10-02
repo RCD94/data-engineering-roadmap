@@ -1,0 +1,22 @@
+[
+    {
+        "producto": "Teclado",
+        "categoria": "Periférico",
+        "precio": 25
+    },
+    {
+        "producto": "Ratón",
+        "categoria": "Periférico",
+        "precio": 15
+    },
+    {
+        "producto": "Monitor",
+        "categoria": "Pantalla",
+        "precio": 150
+    },
+    {
+        "producto": "Webcam",
+        "categoria": "Periférico",
+        "precio": 80
+    }
+]
